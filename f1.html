@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moataz && Nadia Wedding</title>
+  <link rel="stylesheet" href="f2.css" />
+
+  <style>
+   
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 50px;
+    min-height: 100vh;
+
+    /* الخلفية صورة */
+    background-image: url('ii.jpg');  /* ضع اسم صورتك هنا */
+    background-repeat: no-repeat;             /* تمنع التكرار */
+    background-position: center center;       /* تجعل الصورة في المنتصف */
+      background-position: 80% 65%; /* X = 20% من اليسار, Y = 30% من الأعلى */
+
+    /* التحكم في حجم الصورة */
+    background-size: 100% auto; /* العرض 120%، الارتفاع auto للحفاظ على النسبة */
+
+                    /* تغطي الشاشة بالكامل */
+}
+
+
+
+
+
+
+    h1 {
+      font-family: 'CustomScriptFont', cursive;
+      font-size: 3em;
+      color: #a0522d;
+      margin-bottom: 30px;
+    }
+
+    /* الظرف */
+    .envelope {
+    width: 500px;      /* الحجم الجديد */
+    height: 400px;     /* الحجم الجديد */
+    max-width: 50%;    /* يتناسب مع شاشات أصغر */
+    max-height: 30%;   /* يتناسب مع شاشات أصغر */
+    background: url('m1.JPG') no-repeat center center;
+    background-size: cover;
+    border: 2px solid #ccc;
+    margin: 20px auto;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.envelope:hover {
+    transform: scale(1.1);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+
+
+
+    /* الدعوة */
+    .invitation {
+      display: none;
+      margin-top: 20px;
+      background: #fff8f8;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 60%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .invitation.show {
+      display: block;
+    }
+
+    /* كارت الموقع */
+    .location-card {
+      display: inline-block;
+      text-align: left;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+      margin-top: 15px;
+      transition: transform 0.2s ease;
+    }
+
+    .location-card:hover {
+      transform: scale(1.02);
+    }
+
+    .location-card a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .map-image {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .map-text {
+      padding: 10px 15px;
+      background-color: #f9f9f9;
+      font-size: 1em;
+      color: #333;
+      line-height: 1.4;
+    }
+
+    /* العد التنازلي */
+    #countdown-container {
+      margin-top: 50px;
+      width: 100%;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 40px 0;
+    }
+
+    #countdown-container h1 {
+      font-size: 2.5em;
+      color: #7b3f3f;
+      margin-bottom: 10px;
+    }
+
+    #countdown {
+      font-family: 'CustomNumberFont', sans-serif;
+      font-size: 6em;
+      color: #cc3333;
+      font-weight: bold;
+      letter-spacing: 5px;
+      line-height: 1;
+      margin-bottom: 5px;
+    }
+
+    .labels {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      font-size: 1.2em;
+      color: #795548;
+      text-transform: uppercase;
+      margin-top: 10px;
+    }
+
+    #decorative-line {
+      margin-top: 25px;
+      font-size: 2em;
+      color: #a0522d;
+      line-height: 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Moataz & Nadia</h1>
+
+  <!-- الظرف -->
+  <div class="envelope" id="envelope" onclick="openEnvelope()"></div>
+
+  <!-- الدعوة -->
+  <div class="invitation" id="invitation">
+    <h2>You're Invited to Our Wedding!</h2>
+
+    <!-- كارت الموقع -->
+    <div class="location-card">
+      <a href="https://www.google.com/maps?q=دار+المدفعية+قاعة+حورس" target="_blank">
+        <img 
+          src="nn2.JPG" 
+          alt="Dar El Madfeya - Horus Hall Map" 
+          class="map-image">
+        <div class="map-text">
+          <strong>📍 دار المدفعية – قاعة حورس</strong><br>
+          اضغط لفتح الموقع في Google Maps
+        </div>
+      </a>
+    </div>
+
+    <p><strong>Time:</strong> 25/12/2025 – الساعة 6:00 مساءً 🕕</p>
+    <p><em>“In This Moment, Two Hearts Become One. Join Us As We Celebrate Love, Laughter, and Forever.”</em></p>
+  </div>
+
+  <!-- العد التنازلي -->
+  <div id="countdown-container">
+    <h1>Days Left</h1>
+
+    <div id="countdown"></div>
+
+    <div class="labels">
+      <span>DAYS</span>
+      <span>HOURS</span>
+      <span>MINUTES</span>
+      <span>SECONDS</span>
+    </div>
+
+    
+  </div>
+
+  <script>
+    // فتح الظرف
+    function openEnvelope() {
+      const envelope = document.getElementById('envelope');
+      envelope.style.background = "url('m2.JPG') no-repeat center center";
+      envelope.style.backgroundSize = "cover";
+      document.getElementById('invitation').classList.add('show');
+    }
+
+    // العد التنازلي
+    const targetDate = new Date("Dec 25, 2025 18:00:00").getTime();
+
+    const timer = setInterval(function() {
+      const now = new Date().getTime();
+      const distance = targetDate - now;
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      const paddedHours = String(hours).padStart(2, '0');
+      const paddedMinutes = String(minutes).padStart(2, '0');
+      const paddedSeconds = String(seconds).padStart(2, '0');
+
+      document.getElementById("countdown").innerHTML =
+        days + ":" + paddedHours + ":" + paddedMinutes + ":" + paddedSeconds;
+
+      if (distance < 0) {
+        clearInterval(timer);
+        document.getElementById("countdown").innerHTML = "🎉 The day is here! 🎉";
+        document.querySelector(".labels").style.display = 'none';
+      }
+    }, 1000);
+  </script>
+</body>
+</html>

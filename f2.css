@@ -1,0 +1,94 @@
+/* الصفحة العامة */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #fff0f0;
+  padding: 30px;
+  margin: 0;
+  color: #4a2c2a;
+}
+
+
+
+
+h1 {
+  font-family: 'CustomScriptFont', cursive;
+  font-size: 3em;
+  color: #a0522d;
+  margin-bottom: 30px;
+}
+
+/* الظرف 
+.envelope {
+  width: 200px;
+  height: 100px;
+  background: url('m1.JPG') no-repeat center center;
+  background-size: cover;
+  border: 2px solid #ccc;
+  margin: 0 auto;
+  position: relative;
+  cursor: pointer;
+  transition: background 0.5s ease;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}*/
+
+/* الدعوة */
+.invitation {
+  display: none;
+  margin-top: 20px;
+  background: #fff8f8;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.invitation.show {
+  display: block;
+}
+
+/* العد التنازلي */
+#countdown-container {
+  margin-top: 50px;
+  width: 100%;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 40px 0;
+}
+
+#countdown-container h1 {
+  font-size: 2.5em;
+  color: #7b3f3f;
+  margin-bottom: 10px;
+}
+
+#countdown {
+  font-family: 'CustomNumberFont', sans-serif;
+  font-size: 6em;
+  color: #cc3333;
+  font-weight: bold;
+  letter-spacing: 5px;
+  line-height: 1;
+  margin-bottom: 5px;
+}
+
+.labels {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  font-size: 1.2em;
+  color: #795548;
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+
+#decorative-line {
+  margin-top: 25px;
+  font-size: 2em;
+  color: #a0522d;
+  line-height: 0;
+}
